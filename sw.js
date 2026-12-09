@@ -1,5 +1,5 @@
 // CI 注入「workflow run number + commit hash」；同一 commit 重跑時版本保持不變。
-const BUILD_VERSION = "63-4e2b8adbf430";
+const BUILD_VERSION = "64-c3106f1c2945";
 // 同網域（cagoooo.github.io）各工具共用快取空間，只清自己前綴的舊快取
 // （含舊版 vocab-kids-cache-vN）
 const CACHE_PREFIX = "vocab-kids-";
