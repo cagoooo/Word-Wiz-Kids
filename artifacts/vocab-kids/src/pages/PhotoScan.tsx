@@ -36,7 +36,7 @@ async function detectWordsFromImage(base64Image: string, mimeType: string): Prom
 - 如果圖片中沒有英文單字，回傳空陣列 []`;
 
   const response = await fetch(
-    `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent?key=${apiKey}`,
+    `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${apiKey}`,
     {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
@@ -362,7 +362,7 @@ export default function PhotoScan() {
                 </button>
               </div>
               <p className="text-xs text-muted-foreground leading-relaxed">
-                拍照辨識功能需要 Google Gemini API Key（支援 <code className="bg-violet-100 text-violet-800 px-1 rounded">gemini-2.5-flash-lite</code>）。請在下方貼上金鑰後儲存：
+                拍照辨識功能需要 Google Gemini API Key（支援 <code className="bg-violet-100 text-violet-800 px-1 rounded">gemini-3.5-flash-lite</code>）。請在下方貼上金鑰後儲存：
               </p>
               <div className="space-y-2">
                 <input

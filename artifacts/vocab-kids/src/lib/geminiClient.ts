@@ -1,6 +1,6 @@
 /**
  * Direct browser Gemini 2.5 Flash Lite client for image word extraction.
- * Uses gemini-2.5-flash-lite with Vision + JSON output.
+ * Uses gemini-3.5-flash-lite with Vision + JSON output.
  */
 
 export interface ExtractedWord {
@@ -10,7 +10,7 @@ export interface ExtractedWord {
   category: string;
 }
 
-export const GEMINI_VISION_MODEL = 'gemini-2.5-flash-lite';
+export const GEMINI_VISION_MODEL = 'gemini-3.5-flash-lite';
 
 export type GeminiKeyCheck =
   | { status: 'missing'; message: string }

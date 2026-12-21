@@ -618,7 +618,7 @@ function SettingsTab() {
           Gemini 2.5 Flash Lite 金鑰設定
         </h3>
         <p className="text-xs text-muted-foreground">
-          提供英文單字圖片 AI 辨識功能。已支援 <code className="bg-purple-100 text-purple-800 px-1 rounded">gemini-2.5-flash-lite</code> 視覺辨識模型。
+          提供英文單字圖片 AI 辨識功能。已支援 <code className="bg-purple-100 text-purple-800 px-1 rounded">gemini-3.5-flash-lite</code> 視覺辨識模型。
         </p>
         <div className="flex gap-2">
           <input
