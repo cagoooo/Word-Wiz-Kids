@@ -99,7 +99,7 @@ overrides:
   'qs@6': 6.16.1
   'ip-address@10': 10.7.4
   'morgan@1': 1.12.1
-  'hono@4': 4.13.16
+  'hono@4': 4.13.26
   'basic-ftp': '^6.2.1'
   'protobufjs': '^7.6.6'
   'glob': '^14.0.6'
