@@ -77,8 +77,8 @@ onlyBuiltDependencies:
 overrides:
   '@modelcontextprotocol/sdk@1': 1.32.0
   'cross-spawn@7': 7.1.1
-  'ws@7': 7.5.14
-  'ws@8': 8.23.0
+  'ws@7': 7.5.16
+  'ws@8': 8.23.4
   'tar@7': 8.2.3
   websocket-driver: 0.8.3
   proxy-addr: 2.0.8
@@ -86,7 +86,7 @@ overrides:
   'brace-expansion@2': 2.1.7
   'brace-expansion@5': 5.1.6
   'fast-uri@3': 3.1.9
-  'js-yaml@4': 4.3.2
+  'js-yaml@4': 4.3.3
   'browserslist@4': 4.28.7
   'undici@6': 6.29.1
   'undici@8': 8.12.2
